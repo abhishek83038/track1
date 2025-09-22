@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-WxVpPowh/…[truncated]…==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- In your <head> -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      font-optical-sizing: auto;
+      font-style: normal;
+    }
+  </style>
+
+</head>
+
+<body class="">
+
+  <div class="bg-white shadow-md  w-full p-2 px-3 md:px-10 sticky top-0 z-100">
+    <div class=" grid grid-cols-12 max-w-7xl mx-auto">
+      <div class="flex gap-10 col-span-8 md:flex hidden">
+        <div><i class="fa-solid fa-location-crosshairs text-[#daa347] mr-3"></i><span class="font-medium">69A,
+            Prince Baktiar Shah
+            Road,
+            Kolkata - 700033</span></div>
+        <div><i class="fa-regular fa-envelope text-[#daa347] mr-3"></i><span
+            class="font-medium">info@spharetrack.in</span></div>
+      </div>
+
+      <div class="flex gap-2 justify-end col-span-4">
+        <div
+          class="bg-[#daa347] hover:bg-[#2a445b] cursor-pointer size-7 rounded-full flex justify-center items-center">
+          <i class="fa-brands text-white fa-facebook-f"></i>
+        </div>
+        <div
+          class="bg-[#daa347] hover:bg-[#2a445b] cursor-pointer size-7 rounded-full flex justify-center items-center">
+          <i class="fa-brands text-white fa-instagram"></i>
+        </div>
+        <div
+          class="bg-[#daa347] hover:bg-[#2a445b] cursor-pointer size-7 rounded-full flex justify-center items-center">
+          <i class="fa-brands text-white fa-twitter"></i>
+        </div>
+        <div
+          class="bg-[#daa347] hover:bg-[#2a445b] cursor-pointer size-7 rounded-full flex justify-center items-center">
+          <i class="fa-brands text-white fa-linkedin-in"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ///////////////////// header //////////////////// -->
+  <div class="bg-slate-700 py-5 px-3 md:px-10 relative sticky top-11 z-100">
+    <div class="flex justify-between items-center max-w-7xl mx-auto">
+      <div class="items-center">
+        <img src="https://spharetrack.in/site/images/logo.jpg" class="h-10 w-25 bg-slate-100">
+      </div>
+      <div class="flex gap-10 items-center text-white hidden md:flex">
+        <a href="index.html" class="text-[#daa347] font-bold cursor-pointer ">Home</a>
+        <a href="about.html" class="hover:text-[#daa347] font-normal cursor-pointer">About</a>
+        <a href="contact.html" class="hover:text-[#daa347] font-normal cursor-pointer">Contact us</a>
+        <a href="services.html" class="hover:text-[#daa347] font-normal cursor-pointer">Services</a>
+        <a href="login.html" class="bg-[#daa347] hover:bg-white hover:text-[#daa347] font-bold cursor-pointer px-5 py-2 rounded-[5px]">
+          Login
+        </a>
+        <div class="flex gap-2 items-center"><i class="fa-solid fa-phone-volume text-[#daa347] mr-3 text-[30px]"></i>
+          <div>
+            <p class="text-[#daa347] font-normal">Call Us </p>
+            <p class="font-normal">+91 8260 222 23 </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex md:hidden"><i id="openMenu" class="fa-solid fa-bars text-[#daa347] mr-3 text-[20px]"></i>
+      </div>
+
+      <div id="sidebar"
+        class="fixed gap-5 py-10 items-center hidden text-white md:hidden block  h-[100vh] bg-slate-700 w-[300px] right-0 top-0 z-100">
+        <div class="absolute right-5 top-4"><i id="closeMenu"
+            class="fa-solid fa-close text-[#fff] mr-3 text-[30px]"></i></div>
+        <p class="text-[#daa347] font-bold cursor-pointer p-3 mt-10 text-center ">Home</p>
+        <p class="hover:text-[#daa347] font-normal cursor-pointer p-3 text-center">About</p>
+        <p class="hover:text-[#daa347] font-normal cursor-pointer p-3 text-center">Contact us</p>
+        <p class="hover:text-[#daa347] font-normal cursor-pointer p-3 text-center">Services</p>
+        <div
+          class="p-3 flex justify-self-center text-center bg-[#daa347] hover:bg-white hover:text-[#daa347] font-bold cursor-pointer px-5 py-2 rounded-[5px]">
+          Login
+        </div>
+        <div class="flex justify-self-center mt-10 gap-2 items-center"><i
+            class="fa-solid fa-phone-volume text-[#daa347] mr-3 text-[30px]"></i>
+          <div>
+            <p class="text-[#daa347] font-normal">Call Us </p>
+            <p class="font-normal">+91 8260 222 23 </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- /////////////////////////// hero section ///////////////////// -->
+
+  <div class="h-[500px] relative w-full">
+    <div class="absolute inset-0">
+      <img src="https://skywondergps.com/wp-content/uploads/2020/11/sky-wonder-1.jpg" class="w-full h-[500px] ">
+    </div>
+    <div class="bg-[#00000090] absolute inset-0"></div>
+    <div class="absolute  inset-0 flex flex-col justify-center px-5 md:ps-10">
+      <div class="max-w-7xl">
+        <h1 class="text-[#ddd] text-[40px] md:w-[40%] leading-[40px] font-medium">
+          <span class="text-[#daa347]">GPS & GSM</span> based vehicle tracking system
+        </h1>
+        <p class="text-[#999] text-[15px] md:w-[40%] leading-[15px] mt-5">
+          TrackTrip is a product of Abend Solution Pvt. Ltd., technology-oriented Indian company that focuses on
+          monitoring of the vehicle environment, vehicle behavior, and performa</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center overflow-x-hidden"
+    id="aboutSection">
+
+    <!-- Left Content -->
+    <div class="about-left">
+      <p class="text-[#daa347] font-medium">OUR COMPANY</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2">ABOUT US</h2>
+      <p class=" text-gray-600 mt-4">
+        Sphare Track is an high quality fleet management and tracking solutions. Our advanced tracking website gives you
+        the power to monitor your valuable objects and vehicles from any time and any where.
+      </p>
+      <p class=" text-gray-600 mt-3">
+        Spharetrack is a product of Sphare Track, technology-oriented Indian company that focuses on monitoring of the
+        vehicle environment, vehicle behavior, and performance.
+      </p>
+
+      <!-- Features -->
+      <div class="grid sm:grid-cols-2 gap-6 mt-6 features">
+        <div class="flex items-start space-x-3">
+          <div class="text-[#daa347] text-2xl"><i class="fa-solid fa-user-tie"></i></div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Realtime</h4>
+            <p class="text-gray-600 text-sm">24x7 Realtime GPS Tracking.</p>
+          </div>
+        </div>
+        <div class="flex items-start space-x-3">
+          <div class="text-[#daa347] text-2xl"><i class="fa-solid fa-lock"></i></div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Travel</h4>
+            <p class="text-gray-600 text-sm">Travel ,Stoppage ,Idle History.</p>
+          </div>
+        </div>
+        <div class="flex items-start space-x-3">
+          <div class="text-[#daa347] text-2xl"><i class="fa-solid fa-user-tie"></i></div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Access</h4>
+            <p class="text-gray-600 text-sm">Anytime Anywhere Access</p>
+          </div>
+        </div>
+        <div class="flex items-start space-x-3">
+          <div class="text-[#daa347] text-2xl"><i class="fa-solid fa-user-tie"></i></div>
+          <div>
+            <h4 class="font-semibold text-gray-800">Report</h4>
+            <p class="text-gray-600 text-sm">Daily,Monthly Reports.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quote -->
+      <blockquote class="mt-6 italic text-gray-500 border-l-4 border-[#daa347] pl-4">
+        We recognize one of the most challenging issues to date is environmental conservation, and are uncompromising in
+        our dedication to this integral element in all our business activities.”
+      </blockquote>
+
+      <!-- Button -->
+      <button class="mt-6 px-6 py-3 bg-[#daa347] text-white font-semibold rounded-md hover:bg-[#c79328] transition">
+        More About Us
+      </button>
+    </div>
+
+    <!-- Right Content -->
+    <div class="relative about-right">
+      <img src="https://i.pinimg.com/736x/f3/55/a7/f355a734b042d710a14f50459cbe001a.jpg" alt="Consulting"
+        class="rounded-lg shadow-lg">
+
+      <!-- Small Video Box -->
+      <div class="absolute -bottom-8 -left-8 bg-white shadow-lg rounded-lg overflow-hidden w-40 md:w-52">
+        <div class="relative">
+          <img src="https://i.pinimg.com/736x/9a/fb/30/9afb30ced68ed715c8c3b7c08e0aec23.jpg" alt="Video thumbnail">
+          <div class="absolute inset-0 flex items-center justify-center">
+            <button
+              class="w-12 h-12 bg-[#daa347] text-white rounded-full flex items-center justify-center hover:bg-[#c79328] transition">
+              <i class="fa-solid fa-play"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 py-10 service overflow-x-hidden" id="servic">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+      Our <span class="text-[#daa347]">Features</span>
+    </h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 services">
+
+      <!-- Card 1 -->
+      <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#f5e3c2] text-[#daa347] rounded-lg text-2xl mb-4">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800">Realtime GPS Tracking</h4>
+        <p class="text-gray-600 mt-2 text-sm">Track your fleet live with 24x7 real-time monitoring.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#f5e3c2] text-[#daa347] rounded-lg text-2xl mb-4">
+          <i class="fa-solid fa-road"></i>
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800">Travel History</h4>
+        <p class="text-gray-600 mt-2 text-sm">Get detailed stoppage and idle reports anytime.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#f5e3c2] text-[#daa347] rounded-lg text-2xl mb-4">
+          <i class="fa-solid fa-globe"></i>
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800">Anywhere Access</h4>
+        <p class="text-gray-600 mt-2 text-sm">Monitor your assets from any device, anywhere.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#f5e3c2] text-[#daa347] rounded-lg text-2xl mb-4">
+          <i class="fa-solid fa-draw-polygon"></i>
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800">Geo Fencing</h4>
+        <p class="text-gray-600 mt-2 text-sm">Set safe zones & receive alerts when boundaries are crossed.</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#f5e3c2] text-[#daa347] rounded-lg text-2xl mb-4">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800">Reports & Analytics</h4>
+        <p class="text-gray-600 mt-2 text-sm">Generate daily & monthly performance reports.</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#f5e3c2] text-[#daa347] rounded-lg text-2xl mb-4">
+          <i class="fa-solid fa-bell"></i>
+        </div>
+        <h4 class="text-xl font-semibold text-gray-800">Instant Alerts</h4>
+        <p class="text-gray-600 mt-2 text-sm">Get notified instantly for critical events.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 py-10 relative overflow-hidden">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+      Why <span class="text-[#daa347]">Choose us</span>
+    </h2>
+    <div class="absolute -top-20 -left-20 w-96 h-96 bg-slate-300 rounded-full opacity-10 animate-pulse animate-bounce">
+    </div>
+    <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-slate-300 rounded-full opacity-10 animate-pulse"></div>
+    <div class="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row items-center lg:items-start gap-12">
+
+
+
+      <!-- Right: Feature List -->
+      <div class=" grid grid-cols-1 sm:grid-cols-2 gap-8 translate-x-[0px] md:translate-x-[50px]">
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            📍</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Smart GPS Vehicle Tracker</h4>
+            <p class="text-gray-500">Real-time vehicle tracking and monitoring across locations.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            ⚡</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Over Speeding Alerts</h4>
+            <p class="text-gray-500">Instant notifications when speed limits are exceeded.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            🚨</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Panic Button Alert</h4>
+            <p class="text-gray-500">Immediate emergency alerts and calls for help.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            🔧</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Engine Health Status</h4>
+            <p class="text-gray-500">Monitor engine performance for better maintenance.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            🛑</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Engine Immobilizer</h4>
+            <p class="text-gray-500">Secure your vehicle remotely if needed.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            📞</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Impact Alert Calling</h4>
+            <p class="text-gray-500">Automatic calls when an accident or impact occurs.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            🗺️</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Car Location Finder</h4>
+            <p class="text-gray-500">Locate your vehicle anytime with precision.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 hover:bg-slate-100 p-3 hover:rounded-md hover:shadow-md">
+          <div
+            class="text-yellow-400 size-20 shrink-0 bg-slate-200 rounded-full flex justify-center items-center text-2xl mt-1">
+            📌</div>
+          <div>
+            <h4 class="font-semibold text-gray-800 text-lg">Geo Fence Notification</h4>
+            <p class="text-gray-500">Alerts when vehicles enter or leave defined zones.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-gray-50 py-10 relative overflow-hidden">
+    <!-- Background shapes -->
+    <div class="absolute -top-20 -left-20 w-96 h-96 bg-slate-200 rounded-full opacity-30 animate-pulse"></div>
+    <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-slate-300 rounded-full opacity-20 animate-pulse"></div>
+
+    <div class="max-w-6xl mx-auto px-6 mb-18">
+      <!-- Alert Header -->
+      <div class="flex items-center gap-4 mb-8  translate-y-10">
+        <div class="bg-[#daa347] p-3 rounded-full text-white text-2xl animate-bounce">
+          ⚠️
+        </div>
+        <h2 class="text-4xl font-bold text-gray-800">Alerts & Notifications</h2>
+      </div>
+
+      <!-- Alert Card -->
+      <div class="bg-white shadow-xl rounded-2xl p-8 md:p-12 border-l-8 border-[#daa347]  translate-y-10">
+        <p class="text-gray-700  leading-relaxed">
+          Get notified instantly by an SMS, email, or smartphone notifications in case the temperature or humidity
+          levels drop below a certain level. Instant alerts eliminate the risk of spoilage of raw ingredients and cooked
+          products by notifying you immediately in case of an emergency, allowing you to take necessary actions ahead of
+          time. Monitoring cold chain/food storage temperatures throughout the transportation of these goods is critical
+          for improving the safety of food.
+        </p>
+        <div class="mt-6 flex items-center gap-4">
+          <span class="bg-[#daa347] text-white px-4 py-2 rounded-full font-semibold">SMS</span>
+          <span class="bg-[#daa347] text-white px-4 py-2 rounded-full font-semibold">Email</span>
+          <span class="bg-[#daa347] text-white px-4 py-2 rounded-full font-semibold">App Notification</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-gray-50 py-10 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- Section Header -->
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800">
+        What <span class="text-[#daa347]">Our Clients Say</span>
+      </h2>
+      <div class="text-center mb-12  ">
+        <p class="text-gray-600 text-lg md:text-xl">Trusted by hundreds of businesses across India.</p>
+      </div>
+
+      <!-- Testimonial Grid -->
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Testimonial 1 -->
+        <div
+          class="bg-white p-8 rounded-2xl shadow-xl transform   group hover:scale-105 transition-transform duration-300">
+          <div class="text-yellow-400 text-4xl mb-4 size-15 bg-slate-100 rounded-full flex justify-center items-center">
+            “</div>
+          <p class="text-gray-700 mb-6 line-clamp-3">
+            The GPS tracking system has completely transformed our fleet operations. Real-time updates and instant
+            alerts are a game-changer!
+          </p>
+          <div class="flex items-center gap-4">
+            <img src="https://i.pravatar.cc/50?img=1" alt="Client" class="rounded-full w-12 h-12">
+            <div>
+              <h4 class="font-semibold text-gray-800">Rohit Sharma</h4>
+              <p class="text-gray-500 text-sm">Fleet Manager, XYZ Logistics</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div
+          class="bg-white p-8 rounded-2xl shadow-xl transform opacity-0 translate-y-10 group hover:scale-105 transition-transform duration-300">
+          <div class="text-yellow-400 text-4xl mb-4 size-15 bg-slate-100 rounded-full flex justify-center items-center">
+            “</div>
+          <p class="text-gray-700 mb-6 line-clamp-3">
+            Excellent service! The alerts and notifications feature ensures our products remain safe throughout
+            transportation.
+          </p>
+          <div class="flex items-center gap-4">
+            <img src="https://i.pravatar.cc/50?img=2" alt="Client" class="rounded-full w-12 h-12">
+            <div>
+              <h4 class="font-semibold text-gray-800">Sneha Verma</h4>
+              <p class="text-gray-500 text-sm">Operations Head, FoodTech Ltd.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div
+          class="bg-white p-8 rounded-2xl shadow-xl transform opacity-0 translate-y-10 group hover:scale-105 transition-transform duration-300">
+          <div class="text-yellow-400 text-4xl mb-4 size-15 bg-slate-100 rounded-full flex justify-center items-center">
+            “</div>
+          <p class="text-gray-700 mb-6 line-clamp-3">
+            A reliable GPS solution! Easy to use, accurate, and the dashboard makes fleet monitoring effortless.
+          </p>
+          <div class="flex items-center gap-4">
+            <img src="https://i.pravatar.cc/50?img=3" alt="Client" class="rounded-full w-12 h-12">
+            <div>
+              <h4 class="font-semibold text-gray-800">Amit Kapoor</h4>
+              <p class="text-gray-500 text-sm">CEO, Rapid Transport</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-300 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- Top Section -->
+      <div class="grid md:grid-cols-5 gap-8 mb-12">
+        <!-- About -->
+        <div class="col-span-2">
+          <h2 class="text-2xl font-bold text-white mb-4">YourBrand</h2>
+          <p class="text-gray-400">
+            Sphare Track is an high quality fleet management and tracking solutions. Our advanced tracking website gives
+            you the power to monitor your valuable objects and vehicles from any time and any where.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-xl font-semibold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-yellow-400 transition">Home</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition">Services</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition">About</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div>
+          <h3 class="text-xl font-semibold text-white mb-4">Resources</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-yellow-400 transition">Blog</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition">FAQs</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition">Support</a></li>
+            <li><a href="#" class="hover:text-yellow-400 transition">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h3 class="text-xl font-semibold text-white mb-4">Subscribe</h3>
+          <p class="text-gray-400 mb-4">Get the latest updates and offers.</p>
+          <form class="flex flex-col  gap-2">
+            <input type="email" placeholder="Your email"
+              class="p-3 rounded-md w-full sm:w-auto focus:outline-none focus:ring-2 focus:ring-yellow-400 text-gray-900" />
+            <button
+              class="bg-[#daa347] text-gray-900 font-semibold px-5 py-3 rounded-md hover:bg-yellow-500 transition">
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-gray-700 mb-8"></div>
+
+      <!-- Bottom Section -->
+      <div class="flex flex-col md:flex-row items-center justify-between text-gray-400 space-y-4 md:space-y-0">
+        <p>&copy; 2025 YourBrand. All rights reserved.</p>
+        <div class="flex space-x-4">
+          <a href="#" class="hover:text-yellow-400 transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-yellow-400 transition"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="hover:text-yellow-400 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-yellow-400 transition"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Font Awesome CDN for Social Icons -->
+
+
+  <script>
+    const openMenu = document.getElementById("openMenu");
+    const closeMenu = document.getElementById("closeMenu");
+    const sidebar = document.getElementById("sidebar");
+
+    openMenu.addEventListener("click", () => {
+      sidebar.classList.remove("hidden");
+    });
+
+    closeMenu.addEventListener("click", () => {
+      sidebar.classList.add("hidden");
+    });
+  </script>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray('.transform').forEach((card, i) => {
+      gsap.to(card, {
+        scrollTrigger: {
+          trigger: card,
+          start: "top 80%",
+          toggleActions: "play none none none",
+        },
+        opacity: 1,
+        y: 0,
+        duration: 1,
+        delay: i * 0.2,
+        ease: "power3.out"
+      });
+    });
+
+    // Left content animation (slide from left + fade)
+    gsap.fromTo(".about-left",
+      { x: -200, opacity: 0 },
+      {
+        x: 0,
+        opacity: 1,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: "#aboutSection",
+          start: "top 80%",
+          end: "bottom 20%",
+          // scrub: true, // scroll ke sath chalega
+          toggleActions: "restart none none reverse"
+        }
+      }
+    );
+
+    // Right content animation (slide from right + fade)
+    gsap.fromTo(".about-right",
+      { x: 200, opacity: 0 },
+      {
+        x: 0,
+        opacity: 1,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: "#aboutSection",
+          start: "top 80%",
+          end: "bottom 20%",
+          // scrub: true,
+          toggleActions: "restart none none reverse"
+        }
+      }
+    );
+    gsap.fromTo(".services",
+      { x: 200, opacity: 0 },
+      {
+        x: 0,
+        opacity: 1,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: "#servic",
+          start: "top 80%",
+          end: "bottom 20%",
+          // scrub: true,
+          toggleActions: "restart none none reverse"
+        }
+      }
+    );
+
+    // Features stagger animation
+
+  </script>
+
+</body>
+
+</html>
